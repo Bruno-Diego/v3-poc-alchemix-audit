@@ -4,22 +4,17 @@ This README explains how to run the Foundry tests for TransmuterReentrancyExploi
 
 ## Prerequisites
 - Foundry (forge, cast, anvil) installed and on PATH
-- Clone the repository
+- Clone the Alchemix v3-poc official repository
 ```
 git clone https://github.com/alchemix-finance/v3-poc.git
 ```
-- (Optional) Copy the file TransmuterReentrancyExploitTest.t.sol and paste on src/test/
+- Copy the file TransmuterReentrancyExploitTest.t.sol (or the test code inside it)  and paste on src/test/
 
 ## Common commands
 
-Run the full test suite (local, no fork):
-```bash
-forge test -vvvv
-```
-
 Run only the Reentrancy test contract:
 ```bash
-forge test --match-contract ReentrancyExploitTest -vvvv
+forge test --match-contract ReentrancyExploitTest
 ```
 
 Run a single test in that contract:
